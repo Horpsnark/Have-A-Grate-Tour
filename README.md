@@ -11,9 +11,11 @@ npm run dev
 
 ## Deploy to GitHub Pages
 
-This repository is pre-configured with a relative Vite `base: './'` and a GitHub Actions workflow (`.github/workflows/deploy.yml`):
+This repository is pre-configured with a relative Vite `base: './'` and a GitHub Actions workflow (`.github/workflows/deploy.yml`).
 
-1. Push this repository to GitHub (on the `main` branch).
-2. Go to **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. Your game will build and publish automatically on every push to `main`.
+**Required one-time GitHub setup (fixes `Get Pages site failed / Not Found`):**
+
+1. Push this repository to GitHub (on `main` or `master`).
+2. In your GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, change the dropdown from *Deploy from a branch* to **GitHub Actions**.
+4. Re-run the failed workflow in the **Actions** tab (or push a new commit) — your game will build and publish automatically.
