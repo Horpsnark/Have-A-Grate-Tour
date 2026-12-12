@@ -1,0 +1,8 @@
+{
+  "name": "Have a Grate Tour",
+  "description": "Tour from 1965 to 1995: trade on Shakedown Street, craft tie-dyes and hemp bracelets, catch real historical shows, and complete your songbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

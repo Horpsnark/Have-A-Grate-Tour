@@ -1,11 +1,19 @@
-<div align="center">
+# Have a Grate Tour
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Stay on tour from **1965 to 1995** — trade goods on Shakedown Street, craft tie-dyes and hemp bracelets in interactive workshops, keep your van running through highway emergencies, and fill your stamp book and songbook with real historical setlists.
 
-  <h1>Built with AI Studio</h2>
+## Run Locally
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Deploy to GitHub Pages
 
-</div>
+This repository is pre-configured with a relative Vite `base: './'` and a GitHub Actions workflow (`.github/workflows/deploy.yml`):
+
+1. Push this repository to GitHub (on the `main` branch).
+2. Go to **Settings → Pages** in your GitHub repository.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+4. Your game will build and publish automatically on every push to `main`.
